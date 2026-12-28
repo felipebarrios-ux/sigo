@@ -1,16 +1,23 @@
-# React + Vite
+# SIGO — Sistema Integrado de Gestão de Ordens de Serviço (Desktop)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+O **SIGO** foi desenvolvido originalmente no contexto do Projeto Integrador para resolver um problema real de uma empresa parceira: a dificuldade em gerar, acompanhar e manter **ordens de serviço (O.S.)** de forma centralizada, além de permitir que os técnicos em campo acessassem essas informações diretamente pelo celular.
 
-Currently, two official plugins are available:
+Este repositório contém a **versão Desktop** da aplicação, voltada para o controle operacional, administrativo e acompanhamento de indicadores.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ⚙️ Principais Funcionalidades
+* Gestão de clientes, equipamentos, produtos e estoque.
+* Criação, controle e acompanhamento de Ordens de Serviço (O.S.).
+* Painel de relatórios com visão operacional, financeira, agenda semanal de O.S. marcadas e alertas (estoque e atrasos).
+* Integração com o aplicativo mobile (**SIGO App**), garantindo que o técnico visualize as informações atualizadas em campo.
 
-## React Compiler
+## 🏗️ Arquitetura e Tecnologias
+* **Front-end / Desktop:** React, Vite e Electron.
+* **Banco de Dados:** Estruturado com suporte tanto para execução **local/offline** (ideal para ambientes sem internet estável) quanto para sincronização **online** em nuvem (Turso).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Como rodar localmente
+```bash
+# 1. Instale as dependências
+npm install
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+# 2. Inicie o ambiente de desenvolvimento
+npm run dev
