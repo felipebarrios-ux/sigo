@@ -1,0 +1,487 @@
+/* --- Estilos da Tela de Clientes --- */
+
+.section-title {
+  font-size: 1.3rem;
+  color: #f1f5f9;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+/* Formulário de Cadastro */
+.client-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row input,
+.form-row select {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #334155 !important;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  outline: none;
+  color: #f8fafc !important;
+  background-color: #0f172a !important;
+}
+
+.form-row input::placeholder {
+  color: #94a3b8;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+/* Linha de botões principais do formulário */
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  align-items: stretch;
+}
+
+.form-buttons .btn-primary {
+  width: auto;
+  flex: 1;
+  margin-top: 0;
+}
+
+.form-buttons .btn-secondary {
+  background-color: #475569;
+  color: #f8fafc;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.form-buttons .btn-secondary:hover {
+  background-color: #64748b;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin-top: 4px;
+}
+
+.checkbox-container input[type="checkbox"] {
+  cursor: pointer;
+}
+
+.btn-primary {
+  width: 100%;
+  background-color: #0369a1;
+  color: #f0f9ff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #0284c7;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: #334155;
+  margin: 25px 0;
+}
+
+/* Lista de Clientes Cadastrados */
+.client-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.client-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  background-color: #0f172a;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.client-info {
+  font-size: 0.9rem;
+  color: #e2e8f0;
+}
+
+.client-info small {
+  color: #94a3b8 !important;
+}
+
+.client-actions {
+  display: flex;
+  gap: 6px;
+}
+
+/* Botões de Ação */
+.btn-action {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #334155;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-action:hover {
+  opacity: 0.9;
+}
+
+.btn-edit {
+  background-color: #eab308; /* Amarelo */
+  color: #0f172a;
+}
+
+.btn-history {
+  background-color: #0369a1;
+}
+
+.btn-delete {
+  background-color: #ef4444; /* Vermelho */
+}
+
+/* --- Estilos de Equipamentos --- */
+.select-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  outline: none;
+  color: #f8fafc;
+  background-color: #0f172a;
+}
+
+.select-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+.equip-list {
+  padding-left: 20px;
+}
+
+.equip-item {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* --- Estilos de Ordens de Serviço --- */
+.textarea-input {
+  flex: 1;
+  min-height: 42px;
+  max-height: 100px;
+  padding: 10px 12px;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  outline: none;
+  font-family: inherit;
+  resize: vertical;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.textarea-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+.btn-add-peca {
+  background-color: #06b6d4;
+  color: #ffffff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-add-peca:hover {
+  background-color: #0891b2;
+}
+
+.btn-confirm-os {
+  background-color: #16a34a;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  width: fit-content;
+  min-width: 180px;
+}
+
+.btn-confirm-os:hover {
+  background-color: #15803d;
+}
+
+.os-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.os-card {
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 16px;
+  background-color: #0f172a;
+}
+
+.os-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.os-title {
+  font-weight: 700;
+  color: #f1f5f9;
+  font-size: 0.95rem;
+}
+
+.os-status {
+  color: #f59e0b;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.os-details {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin-bottom: 8px;
+}
+
+.os-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  color: #4ade80;
+  font-weight: 600;
+}
+
+/* --- Estilos da Tela de Relatórios --- */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.kpi-card {
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.kpi-card.border-green { border-left: 4px solid #16a34a; }
+.kpi-card.border-blue { border-left: 4px solid #2563eb; }
+.kpi-card.border-amber { border-left: 4px solid #f59e0b; }
+.kpi-card.border-cyan { border-left: 4px solid #06b6d4; }
+
+.kpi-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.kpi-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.alert-box {
+  background-color: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+  padding: 14px 16px;
+  border-radius: 6px;
+  margin-bottom: 25px;
+}
+
+.alert-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.report-section {
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 16px;
+  background-color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.report-subtitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 12px;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.report-table th {
+  background-color: #1e293b;
+  padding: 10px;
+  color: #cbd5e1;
+  font-weight: 700;
+  border-bottom: 1px solid #334155;
+}
+
+.report-table td {
+  padding: 10px;
+  border-bottom: 1px solid #1e293b;
+  color: #e2e8f0;
+}
+
+/* --- Estilos da Tela de Login --- */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 90vh;
+}
+
+.login-box {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+}
+
+.login-error {
+  background-color: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  margin-bottom: 15px;
+}
+
+.user-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0f172a;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 0.85rem;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+}
+
+.btn-logout {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-logout:hover {
+  background-color: #dc2626;
+}
+
+/* Fundo da página */
+body {
+  margin: 0;
+  padding: 5vh 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0b1120;
+  background-image: url('./assets/repeating-triangles.svg');
+  background-repeat: repeat;
+  background-attachment: fixed;
+  background-size: auto;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Quadro principal (telas internas) em #1E293B */
+.app-container {
+  width: 70vw;
+  max-width: none;
+  background-color: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+  padding: 30px;
+}
+
+@media (max-width: 900px) {
+  .app-container {
+    width: 92vw;
+  }
+}

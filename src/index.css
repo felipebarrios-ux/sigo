@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0b1120;
+  background-image: radial-gradient(#334155 1px, transparent 1px), radial-gradient(#334155 1px, #0b1120 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 5vh 0;
+}
+
+.app-container {
+  width: 70vw;
+  max-width: none;
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+  padding: 30px;
+}
+
+@media (max-width: 900px) {
+  .app-container {
+    width: 92vw;
+  }
+}
+
+/* Header */
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  color: #f8fafc;
+  margin-bottom: 20px;
+}
+
+.header-title span {
+  font-size: 1.8rem;
+}
+
+/* Navegação por Abas */
+.tabs-nav {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  border: 1px solid #334155;
+  background-color: #0f172a;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  background-color: #334155;
+  color: #ffffff;
+}
+
+.tab-btn.active {
+  background-color: #0369a1;
+  color: #f0f9ff;
+  border-color: #0284c7;
+}
+
+/* Conteúdo da Página */
+.page-content {
+  width: 100%;
+}
